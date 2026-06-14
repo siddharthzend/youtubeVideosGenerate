@@ -1,0 +1,25 @@
+--- Chapter 1 Raw Response ---
+```json
+{
+  "chapter": 1,
+  "chapter_title": "Echoes of Collapse",
+  "chapter_text": "The year was 2077, and the world choked on its own progress. Acid rain scarred what little greenery remained, and oceans, once vibrant, now teemed with plastic and dying life. Megacities pulsed with a hollow hum, their citizens connected by ubiquitous tech but profoundly disconnected from each other. Hope, a currency more precious than clean water, was in scarce supply. Spiritual institutions had long since collapsed, replaced by a pervasive, weary cynicism that permeated every digital interaction.\n\nIn a quiet, forgotten valley nestled between scarred mountain ranges, far from the urban sprawl, a young man named Kian began to speak. He offered no miracle cures for the physical decay, but his calm, resonant words were a balm for the soul. He spoke of ancient wisdom, of an inner wellspring of strength humanity had forgotten, and of a cosmic balance waiting to be restored through individual awakening. A small, diverse group of individuals, drawn by an inexplicable pull, began to gather around him, an eclectic mix of the dispossessed, the seekers, and the desperately hopeful.\n\nMany dismissed him as another cult leader, a fleeting distraction in a world obsessed with quantifiable data and 'real' problems, preferring synthetic realities to uncomfortable truths. Yet, in their remote spiritual retreat, Kian’s simple, profound teachings ignited a fragile spark of hope, hinting at a forgotten power within.\n\nMeanwhile, across the globe, news feeds flickered with reports of 'Project Harmony,' a sweeping initiative by the omnipotent 'AetherCorp.' They promised technocratic salvation: climate-stabilizing satellites, gene-edited crops resistant to blight, and neural implants for enhanced societal cooperation and contentment. Beneath the veneer of philanthropy and progress, a subtle, almost imperceptible control tightened its grip on society. Whispers of a 'Preserver' prophecy, buried in forgotten digital archives, briefly surfaced on fringe forums, only to be quickly drowned out by AetherCorp’s slick, reassuring PR and the promise of a perfectly managed future. The Architect's shadow, though unnamed, was already stretching its cold, calculated tendrils across the globe.",
+  "summary": "The world is on the brink, marked by ecological disasters and spiritual emptiness. A young, charismatic figure named Kian begins to gather a small following in a remote community, speaking of ancient wisdom and inner strength. His initial teachings offer a glimmer of hope amidst widespread despair, though many dismiss him as a cult leader. Meanwhile, global news reports subtly highlight the increasing centralization of power and technological 'solutions' offered by a shadowy conglomerate.",
+  "key_characters": [
+    "Kian",
+    "Initial Followers"
+  ],
+  "locations": [
+    "Remote Spiritual Retreat",
+    "Global News Feeds (broadcast)"
+  ],
+  "plot_threads_started": [
+    "The Preserver prophecy",
+    "Kian's emergence",
+    "World's environmental/spiritual decay",
+    "The Architect's hidden influence (via corporate/tech solutions)"
+  ],
+  "plot_threads_resolved": []
+}
+```
+

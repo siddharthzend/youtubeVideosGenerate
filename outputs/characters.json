@@ -1,0 +1,199 @@
+[
+  {
+    "name": "Elara",
+    "role": "Royal scholar turned rebel, protagonist, Archmage, co-founder of new academies.",
+    "importance": "main",
+    "first_appearance_chapter": 1,
+    "relationships": [
+      "Ignis",
+      "Lyra",
+      "Kael",
+      "Brenn",
+      "Purifier Army",
+      "Commander Volkov"
+    ]
+  },
+  {
+    "name": "Purifier Army",
+    "role": "Oppressive regime, main antagonistic force.",
+    "importance": "main",
+    "first_appearance_chapter": 1,
+    "relationships": [
+      "Elara",
+      "Lyra",
+      "Kael",
+      "Ignis",
+      "Commander Volkov"
+    ]
+  },
+  {
+    "name": "Commander Volkov",
+    "role": "Ruthless leader of the Purifiers, primary antagonist, wielder of corrupted artifact.",
+    "importance": "main",
+    "first_appearance_chapter": 1,
+    "relationships": [
+      "Elara",
+      "Kael",
+      "Purifier Army",
+      "Ignis"
+    ]
+  },
+  {
+    "name": "Kael",
+    "role": "Rogue warrior, former Purifier enforcer, coerced spy, redeemed ally, diplomat, protector.",
+    "importance": "main",
+    "first_appearance_chapter": 2,
+    "relationships": [
+      "Elara",
+      "Lyra",
+      "Brenn",
+      "Ignis",
+      "Commander Volkov",
+      "Kael's Sister"
+    ]
+  },
+  {
+    "name": "Lyra",
+    "role": "Young elemental mage, ally, Ignis's trainer, Archmage, co-founder of new academies.",
+    "importance": "main",
+    "first_appearance_chapter": 2,
+    "relationships": [
+      "Elara",
+      "Kael",
+      "Brenn",
+      "Ignis",
+      "Purifier Army"
+    ]
+  },
+  {
+    "name": "Brenn",
+    "role": "Wise elder, guide, ally (deceased).",
+    "importance": "main",
+    "first_appearance_chapter": 2,
+    "relationships": [
+      "Elara",
+      "Lyra",
+      "Kael",
+      "Ignis",
+      "Purifier Army"
+    ]
+  },
+  {
+    "name": "Ignis",
+    "role": "The last dragon, conduit of magic, Elara's companion, guardian of Sanctuary of Aerthos, symbol of hope.",
+    "importance": "main",
+    "first_appearance_chapter": 2,
+    "relationships": [
+      "Elara",
+      "Lyra",
+      "Kael",
+      "Brenn",
+      "Purifier Army"
+    ]
+  },
+  {
+    "name": "Eldorian villagers",
+    "role": "Oppressed citizens under Purifier influence, provide exposition.",
+    "importance": "minor",
+    "first_appearance_chapter": 5,
+    "relationships": [
+      "Purifier Army"
+    ]
+  },
+  {
+    "name": "Cloud Serpents",
+    "role": "Pirate collective, provide transport and ancient lore.",
+    "importance": "supporting",
+    "first_appearance_chapter": 7,
+    "relationships": [
+      "Elara",
+      "Lyra",
+      "Kael",
+      "Brenn",
+      "Ignis",
+      "Captain Valerius"
+    ]
+  },
+  {
+    "name": "Captain Valerius",
+    "role": "Captain of the Cloud Serpents.",
+    "importance": "supporting",
+    "first_appearance_chapter": 7,
+    "relationships": [
+      "Cloud Serpents",
+      "Elara",
+      "Lyra",
+      "Kael",
+      "Brenn",
+      "Ignis"
+    ]
+  },
+  {
+    "name": "Kael's Sister",
+    "role": "Kael's family, used by Volkov to coerce Kael.",
+    "importance": "minor",
+    "first_appearance_chapter": 12,
+    "relationships": [
+      "Kael",
+      "Commander Volkov"
+    ]
+  },
+  {
+    "name": "Ironheart Dwarves",
+    "role": "Reclusive clan, become allies, provide lore and military aid.",
+    "importance": "supporting",
+    "first_appearance_chapter": 13,
+    "relationships": [
+      "Elara",
+      "Lyra",
+      "Kael",
+      "Brenn",
+      "Ignis",
+      "Dwarven Elder Borin",
+      "Purifier Army"
+    ]
+  },
+  {
+    "name": "Dwarven Elder Borin",
+    "role": "Leader of the Ironheart Dwarves, wise figure, ally.",
+    "importance": "supporting",
+    "first_appearance_chapter": 13,
+    "relationships": [
+      "Ironheart Dwarves",
+      "Elara",
+      "Lyra",
+      "Kael",
+      "Brenn",
+      "Ignis"
+    ]
+  },
+  {
+    "name": "The Aerie",
+    "role": "Guild of sky-ship pilots, provide aerial support and technology.",
+    "importance": "supporting",
+    "first_appearance_chapter": 14,
+    "relationships": [
+      "Elara",
+      "Lyra",
+      "Kael",
+      "Brenn",
+      "Ignis",
+      "Captain Anya",
+      "Purifier Army"
+    ]
+  },
+  {
+    "name": "Captain Anya",
+    "role": "Leader of The Aerie.",
+    "importance": "supporting",
+    "first_appearance_chapter": 14,
+    "relationships": [
+      "The Aerie",
+      "Elara",
+      "Lyra",
+      "Kael",
+      "Brenn",
+      "Ignis"
+    ]
+  }
+]

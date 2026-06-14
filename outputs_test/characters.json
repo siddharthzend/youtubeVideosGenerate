@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Elara",
+    "role": "Scavenger, chosen one, magic-user, guardian of the Heartstone",
+    "importance": "main",
+    "first_appearance_chapter": 1,
+    "relationships": []
+  },
+  {
+    "name": "Ignis",
+    "role": "Dying ancient dragon, last of his kind, spiritual guide, essence of the Heartstone",
+    "importance": "main",
+    "first_appearance_chapter": 1,
+    "relationships": []
+  },
+  {
+    "name": "Dragon-Slayers",
+    "role": "Antagonistic force, hunters of magic and dragons",
+    "importance": "supporting",
+    "first_appearance_chapter": 3,
+    "relationships": []
+  },
+  {
+    "name": "Ancient Matriarch",
+    "role": "Ancestor of Elara, guardian, magic-weaver",
+    "importance": "supporting",
+    "first_appearance_chapter": 5,
+    "relationships": []
+  },
+  {
+    "name": "Roric",
+    "role": "Hunter, ally, guardian of magical wildlands",
+    "importance": "supporting",
+    "first_appearance_chapter": 7,
+    "relationships": []
+  },
+  {
+    "name": "Lyra",
+    "role": "Eccentric scholar, ally, preserver of lore, educator",
+    "importance": "supporting",
+    "first_appearance_chapter": 7,
+    "relationships": []
+  },
+  {
+    "name": "Kaelen",
+    "role": "Rogue, ally, discoverer, justice-seeker",
+    "importance": "supporting",
+    "first_appearance_chapter": 8,
+    "relationships": []
+  },
+  {
+    "name": "Sir Gideon",
+    "role": "Exiled knight, honorable ally, sacrifice",
+    "importance": "supporting",
+    "first_appearance_chapter": 8,
+    "relationships": []
+  },
+  {
+    "name": "Commander Kael",
+    "role": "Leader of the Dragon-Slayers, main antagonist",
+    "importance": "main",
+    "first_appearance_chapter": 9,
+    "relationships": []
+  },
+  {
+    "name": "Dragon-Slayer Lieutenants",
+    "role": "Commanders under Kael, elite Dragon-Slayers",
+    "importance": "supporting",
+    "first_appearance_chapter": 9,
+    "relationships": []
+  }
+]

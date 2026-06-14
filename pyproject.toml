@@ -1,0 +1,12 @@
+[project]
+name = "story-multiagent"
+version = "0.1.0"
+description = "Phase 1 architecture for a LangGraph-based multi-agent story generation system."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langgraph"
+]
+
+[project.urls]
+"Home" = "https://example.com/story-multiagent"
